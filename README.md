@@ -6,12 +6,12 @@
 
 <img src="https://files.catbox.moe/1r08td.png" width="50%" align="center">
 
-<details> <summary>$\color{#504a47}{\textsf{}}$ </summary> 
+<details> <summary>$\color{#494341}{\textsf{}}$ </summary> 
      
-<sub>[@chick-habit](https://github.com/chick-habit)ㅤ[@yvoisen](https://github.com/yvoisen)ㅤ[@coIdified](https://github.com/coIdified)ㅤ[@dummyinbed](https://github.com/dummyinbed)ㅤ^_^ <br> 
+<sub>[@chick-habit](https://github.com/chick-habit)ㅤ[@yvoisen](https://github.com/yvoisen)ㅤ[@coIdified](https://github.com/coIdified)ㅤ[@dummyinbed](https://github.com/dummyinbed)ㅤ$\color{#494341}{\textsf{ㅤ^_^ㅤ}}$ <br> 
 [@crushdow](https://github.com/crushdow)ㅤ[@sunnyfoggy](https://github.com/sunnyfoggy)ㅤ[@deepaffection](https://github.com/deepaffection)ㅤ[@themacewielder](https://github.com/themacewielder)ㅤ[@sokizsp4ceship](https://github.com/sokizsp4ceship) <br>ㅤ[@tirgery123](https://github.com/tirgery123)ㅤ[@elisxne](https://github.com/elisxne)ㅤ[@sourweevil](https://github.com/sourweevil)ㅤ[@debthverified](https://github.com/debthverified)ㅤ[@itrappedfan](https://github.com/itrappedfan)
   
-<details> <summary>$\color{#504a47}{\textsf{ㅤthanks toㅤ}}$ </summary> 
+<details> <summary>$\color{#494341}{\textsf{ㅤthanks toㅤ}}$ </summary> 
 
 <sub>[@title-town](https://github.com/title-town)ㅤ[@pt-players](https://github.com/pt-players)ㅤ[@pt-fashion](https://github.com/pt-fashion)ㅤ[@compliment-town](https://github.com/compliment-town)ㅤ[@pt-walk-of-fame](https://github.com/pt-walk-of-fame)ㅤ[@pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ𝖾𝗍𝖼.</details>
 
