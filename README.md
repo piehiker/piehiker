@@ -8,7 +8,7 @@
 
 <details> <summary>$\color{#494341}{\textsf{}}$ </summary> 
      
-<sub>[@chick-habit](https://github.com/chick-habit)ㅤ[@yvoisen](https://github.com/yvoisen)ㅤ[@coIdified](https://github.com/coIdified)ㅤ[@dummyinbed](https://github.com/dummyinbed)ㅤ$\color{#494341}{\textsf{ㅤ^_^ㅤ}}$ <br> 
+<sub>[@chick-habit](https://github.com/chick-habit)ㅤ[@yvoisen](https://github.com/yvoisen)ㅤ[@coIdified](https://github.com/coIdified)ㅤ[@dummyinbed](https://github.com/dummyinbed)ㅤ^_^ <br> 
 [@crushdow](https://github.com/crushdow)ㅤ[@sunnyfoggy](https://github.com/sunnyfoggy)ㅤ[@deepaffection](https://github.com/deepaffection)ㅤ[@themacewielder](https://github.com/themacewielder)ㅤ[@sokizsp4ceship](https://github.com/sokizsp4ceship) <br>ㅤ[@tirgery123](https://github.com/tirgery123)ㅤ[@elisxne](https://github.com/elisxne)ㅤ[@sourweevil](https://github.com/sourweevil)ㅤ[@debthverified](https://github.com/debthverified)ㅤ[@itrappedfan](https://github.com/itrappedfan)
   
 <details> <summary>$\color{#494341}{\textsf{ㅤthanks toㅤ}}$ </summary> 
